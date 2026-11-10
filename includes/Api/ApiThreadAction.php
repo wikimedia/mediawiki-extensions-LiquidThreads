@@ -76,18 +76,15 @@ class ApiThreadAction extends ApiEditPage {
 		}
 
 		// Find the appropriate module
-		$actions = $this->getActions();
-
-		$method = $actions[$action];
-
-		$this->$method( $threads, $params );
+		( $this->getActions()[$action] )( $threads, $params );
 	}
 
 	/**
 	 * @param (Thread|string)[] $threads
 	 * @param array $params
+	 * @suppress PhanUnusedPrivateMethodParameter Used as callback with fix signature
 	 */
-	public function actionMarkRead( array $threads, $params ) {
+	private function actionMarkRead( array $threads, array $params ) {
 		$user = $this->getUser();
 
 		$result = [];
@@ -131,8 +128,9 @@ class ApiThreadAction extends ApiEditPage {
 	/**
 	 * @param Thread[] $threads
 	 * @param array $params
+	 * @suppress PhanUnusedPrivateMethodParameter Used as callback with fix signature
 	 */
-	public function actionMarkUnread( array $threads, $params ) {
+	private function actionMarkUnread( array $threads, array $params ) {
 		$result = [];
 
 		$user = $this->getUser();
@@ -155,7 +153,7 @@ class ApiThreadAction extends ApiEditPage {
 	 * @param Thread[] $threads
 	 * @param array $params
 	 */
-	public function actionSplit( array $threads, $params ) {
+	private function actionSplit( array $threads, array $params ) {
 		if ( count( $threads ) > 1 ) {
 			$this->dieWithError( 'apierror-liquidthreads-onlyone', 'too-many-threads' );
 		} elseif ( count( $threads ) < 1 ) {
@@ -226,7 +224,7 @@ class ApiThreadAction extends ApiEditPage {
 	 * @param Thread[] $threads
 	 * @param array $params
 	 */
-	public function actionMerge( array $threads, $params ) {
+	private function actionMerge( array $threads, array $params ) {
 		if ( count( $threads ) < 1 ) {
 			$this->dieWithError( 'apihelp-liquidthreads-threadneeded', 'no-specified-threads' );
 		}
@@ -285,8 +283,9 @@ class ApiThreadAction extends ApiEditPage {
 	/**
 	 * @param Thread[] $threads
 	 * @param array $params
+	 * @suppress PhanUnusedPrivateMethodParameter Used as callback with fix signature
 	 */
-	public function actionNewThread( $threads, $params ) {
+	private function actionNewThread( array $threads, array $params ) {
 		// T206901: Validate talkpage parameter
 		if ( $params['talkpage'] === null ) {
 			$this->dieWithError( [ 'apierror-missingparam', 'talkpage' ] );
@@ -312,6 +311,7 @@ class ApiThreadAction extends ApiEditPage {
 		}
 
 		$subject = $params['subject'];
+		/** @var Title|null $title */
 		$title = null;
 		$subjectOk = Thread::validateSubject( $subject, $user, $title, null, $talkpage );
 
@@ -409,7 +409,7 @@ class ApiThreadAction extends ApiEditPage {
 	 * @param Thread[] $threads
 	 * @param array $params
 	 */
-	public function actionEdit( array $threads, $params ) {
+	private function actionEdit( array $threads, array $params ) {
 		if ( count( $threads ) > 1 ) {
 			$this->dieWithError( 'apierror-liquidthreads-onlyone', 'too-many-threads' );
 		} elseif ( count( $threads ) < 1 ) {
@@ -529,7 +529,7 @@ class ApiThreadAction extends ApiEditPage {
 	 * @param Thread[] $threads
 	 * @param array $params
 	 */
-	public function actionReply( array $threads, $params ) {
+	private function actionReply( array $threads, array $params ) {
 		// Validate thread parameter
 		if ( count( $threads ) > 1 ) {
 			$this->dieWithError( 'apierror-liquidthreads-onlyone', 'too-many-threads' );
@@ -657,7 +657,7 @@ class ApiThreadAction extends ApiEditPage {
 	 * @param Thread $thread
 	 * @return string
 	 */
-	protected function renderThreadPostAction( Thread $thread ) {
+	private function renderThreadPostAction( Thread $thread ) {
 		$thread = $thread->topmostThread();
 
 		// Set up OutputPage
@@ -685,7 +685,7 @@ class ApiThreadAction extends ApiEditPage {
 	 * @param Thread[] $threads
 	 * @param array $params
 	 */
-	public function actionSetSubject( array $threads, $params ) {
+	private function actionSetSubject( array $threads, array $params ) {
 		// Validate thread parameter
 		if ( count( $threads ) > 1 ) {
 			$this->dieWithError( 'apierror-liquidthreads-onlyone', 'too-many-threads' );
@@ -755,7 +755,7 @@ class ApiThreadAction extends ApiEditPage {
 	 * @param Thread[] $threads
 	 * @param array $params
 	 */
-	public function actionSetSortkey( array $threads, $params ) {
+	private function actionSetSortkey( array $threads, array $params ) {
 		// First check for threads
 		if ( !count( $threads ) ) {
 			$this->dieWithError( 'apihelp-liquidthreads-threadneeded', 'no-specified-threads' );
@@ -817,7 +817,7 @@ class ApiThreadAction extends ApiEditPage {
 	 * @param Thread[] $threads
 	 * @param array $params
 	 */
-	public function actionInlineEditForm( array $threads, $params ) {
+	private function actionInlineEditForm( array $threads, array $params ) {
 		$method = $talkpage = $operand = null;
 
 		if ( isset( $params['method'] ) ) {
@@ -851,18 +851,21 @@ class ApiThreadAction extends ApiEditPage {
 		$this->getResult()->addValue( null, 'threadaction', $result );
 	}
 
-	public function getActions() {
+	/**
+	 * @return array<string,callable>
+	 */
+	private function getActions(): array {
 		return [
-			'markread' => 'actionMarkRead',
-			'markunread' => 'actionMarkUnread',
-			'split' => 'actionSplit',
-			'merge' => 'actionMerge',
-			'reply' => 'actionReply',
-			'newthread' => 'actionNewThread',
-			'setsubject' => 'actionSetSubject',
-			'setsortkey' => 'actionSetSortkey',
-			'edit' => 'actionEdit',
-			'inlineeditform' => 'actionInlineEditForm',
+			'markread' => $this->actionMarkRead( ... ),
+			'markunread' => $this->actionMarkUnread( ... ),
+			'split' => $this->actionSplit( ... ),
+			'merge' => $this->actionMerge( ... ),
+			'reply' => $this->actionReply( ... ),
+			'newthread' => $this->actionNewThread( ... ),
+			'setsubject' => $this->actionSetSubject( ... ),
+			'setsortkey' => $this->actionSetSortkey( ... ),
+			'edit' => $this->actionEdit( ... ),
+			'inlineeditform' => $this->actionInlineEditForm( ... ),
 		];
 	}
 

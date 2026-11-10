@@ -1692,6 +1692,14 @@ class Thread {
 		}
 	}
 
+	/**
+	 * @param string|false $subject
+	 * @param User $user
+	 * @param Title|null &$title
+	 * @param Thread|null $replyTo
+	 * @param Article $article
+	 * @return bool
+	 */
 	public static function validateSubject( $subject, User $user, &$title, $replyTo, $article ) {
 		$t = null;
 		$ok = true;
