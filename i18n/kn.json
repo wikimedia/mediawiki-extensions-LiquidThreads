@@ -3,16 +3,37 @@
 		"authors": [
 			"Dimension10",
 			"Nayvik",
-			"ಮಲ್ನಾಡಾಚ್ ಕೊಂಕ್ಣೊ"
+			"ಮಲ್ನಾಡಾಚ್ ಕೊಂಕ್ಣೊ",
+			"Srf123"
 		]
 	},
 	"lqt_delete": "ಅಳಿಸು",
+	"lqt_noreason": "ಯಾವ ಕಾರಣ ನೀಡಲಾಗಿಲ್ಲ.",
+	"lqt_summary_notice_link": "ಒಂದು ಸಾರಾಂಶವನ್ನು ಬರೆಯಿರಿ",
+	"lqt_summary_subtitle": "\"$1\" ರ ಸಾರಾಂಶ",
+	"lqt_move_move": "ಸ್ಥಳಾಂತರಿಸಿ",
+	"lqt_move_noreason": "ಯಾವ ಕಾರಣ ನೀಡಲಾಗಿಲ್ಲ.",
 	"lqt-title": "ಶೀರ್ಷಿಕೆ",
 	"lqt-summary": "ಸಾರಾಂಶ",
+	"lqt-read-message": "ಓದಿರುವುದಾಗಿ ಗುರುತು ಮಾಡಿ",
+	"lqt-read-all": "ಎಲ್ಲವನ್ನೂ ಓದಿರುವುದಾಗಿ ಗುರುತು ಮಾಡಿ",
+	"lqt-count-marked-read": "$1 {{PLURAL:$1|ಸಂದೇಶವನ್ನು|ಸಂದೇಶಗಳನ್ನು}} ಓದಿರುವುದಾಗಿ ಗುರುತು ಮಾಡಲಾಗಿದೆ.",
+	"lqt-no-new-messages": "ನಿಮಗಾಗಿ ಯಾವುದೇ ಹೊಸ ಸಂದೇಶಗಳಿಲ್ಲ.",
+	"lqt-history-time": "ಸಮಯ",
+	"lqt-history-action": "ಚಟುವಟಿಕೆ",
 	"lqt-history-comment": "ಟಿಪ್ಪಣಿ",
+	"lqt-header-actions": "ಕ್ರಿಯೆಗಳು",
+	"lqt-movethread": "ಸ್ಥಳಾಂತರಿಸಿ",
+	"lqt-menu-trigger": "ಇನ್ನಷ್ಟು",
 	"lqt-search-button": "ಹುಡುಕು",
 	"lqt-save-subject": "ಉಳಿಸಿ",
 	"lqt-cancel-subject-edit": "ರದ್ದುಮಾಡಿ",
+	"lqt-drag-save": "ಧೃಡಪಡಿಸಿ",
 	"lqt-drag-reason": "ಕಾರಣ:",
-	"lqt-preview-signature": "(ಮುನ್ನೋಟ)"
+	"lqt-edit-signature": "(ಸಹಿಯನ್ನು ಸಂಪಾದಿಸಿ)",
+	"lqt-preview-signature": "(ಮುನ್ನೋಟ)",
+	"lqt-newmessages-n": "ಹೊಸ {{PLURAL:$1|ಸಂದೇಶ|ಸಂದೇಶಗಳು}} ($1)",
+	"lqt_newmessages-title": "ಹೊಸ ಸಂದೇಶಗಳು",
+	"nstab-summary": "ಸಾರಾಂಶ",
+	"pageinfo-usinglqt-yes": "ಹೌದು"
 }
