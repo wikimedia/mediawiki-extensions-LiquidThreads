@@ -315,8 +315,11 @@ class Hooks {
 		if ( $thread ) {
 			$text = $thread->subject();
 
-			$title = clone $thread->topmostThread()->title();
-			$title->setFragment( '#' . $thread->getAnchorName() );
+			$topmostTitle = $thread->topmostThread()->title();
+			if ( $topmostTitle ) {
+				$title = clone $topmostTitle;
+				$title->setFragment( '#' . $thread->getAnchorName() );
+			}
 		}
 
 		return true;
