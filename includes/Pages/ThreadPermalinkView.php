@@ -30,17 +30,16 @@ class ThreadPermalinkView extends LqtView {
 
 			$links['actions'] = [];
 
-			unset( $links['namespaces'][$talkKey] );
+			unset( $links['associated-pages'][$talkKey] );
 			return;
 		}
 
 		// Insert 'article' and 'discussion' namespace-tabs
 		$new_nstabs = self::getCustomTabs( $view );
 
-		$nstabs =& $links['namespaces'];
+		$nstabs =& $links['associated-pages'];
 
 		unset( $nstabs[$talkKey] );
-		// (T416981) The 'namespaces' menu is legacy, and might not exist
 		$nstabs = $new_nstabs + ( $nstabs ?? [] );
 
 		// Remove some views.
