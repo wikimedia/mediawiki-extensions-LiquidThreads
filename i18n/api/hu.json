@@ -1,7 +1,8 @@
 {
 	"@metadata": {
 		"authors": [
-			"Tacsipacsi"
+			"Tacsipacsi",
+			"Dj"
 		]
 	},
 	"apihelp-feedthreads-summary": "Megbeszélésszálak lekérése hírcsatornaként.",
@@ -24,16 +25,28 @@
 	"apihelp-query+threads-param-root": "Szűrés ezeknek a gyökérszálaknak a szálaira.",
 	"apihelp-query+threads-param-summary": "Szűrés az ezekhez az összefoglalólapokhoz tartozó szálakra.",
 	"apihelp-query+threads-param-id": "A megadott azonosítójú szálak lekérése.",
+	"apihelp-query+threads-param-render": "A megjelenített beszélgetési szál szerepeljen-e az eredmények között.",
+	"apihelp-query+threads-param-renderlevel": "A megjelenítés kezdőszintje (a mélységkorlátozások stb. figyelembevételéhez).",
+	"apihelp-query+threads-param-renderthreadpos": "Megjelenítéskor a beszélgetési szál pozíciója az adott szinten megjelenített szálak csoportján belül (némileg befolyásolja a megjelenítést).",
+	"apihelp-query+threads-param-renderthreadcount": "Megjelenítéskor az adott szinthez tartozó csoportban lévő beszélgetési szálak száma.",
+	"apihelp-query+threads-param-rendermaxthreadcount": "A megjelenítendő válaszok maximális száma, amelyen felül egy „{{int:lqt-thread-show-more}}” hivatkozás jelenik meg.",
+	"apihelp-query+threads-param-rendermaxdepth": "A megjelenítendő válaszok maximális mélysége, amelyen túl a válaszok helyett egy „X válasz megjelenítése” hivatkozás jelenik meg.",
+	"apihelp-query+threads-param-renderstartrepliesat": "A válaszok megjelenítésének kezdőpozíciója (belső használatra, további válaszok betöltéséhez).",
 	"apihelp-query+threads-example-1": "A [[Talk:Main Page]] szálainak lekérése.",
 	"apihelp-query+threads-example-2": "Az 1, 2, 3 és 4 azonosítójú szálak lekérése.",
 	"apihelp-threadaction-summary": "Lehetővé teszi műveletek végzését szálakon és szálakat használó beszélgetések hozzászólásain.",
 	"apihelp-threadaction-param-thread": "A műveletben érintett szálazonosítók.",
+	"apihelp-threadaction-param-talkpage": "Az a vitalap, amelyen a műveletet végre kell hajtani (ha alkalmazható).",
 	"apihelp-threadaction-param-threadaction": "Az elvégzendő művelet.",
 	"apihelp-threadaction-param-subject": "Az új vagy szétválasztott szál tárgya.",
+	"apihelp-threadaction-param-reason": "A művelet indoklása vagy összefoglalója (ha alkalmazható).",
 	"apihelp-threadaction-param-newparent": "Szálak összevonásakor az új szülő azonosítója vagy címe.",
 	"apihelp-threadaction-param-text": "A létrehozandó hozzászólás szövege.",
+	"apihelp-threadaction-param-render": "Hozzászólás és válasz küldése esetén a módosítást követően a legfelső szintű beszélgetési szál megjelenített változata is szerepel az eredményben.",
+	"apihelp-threadaction-param-bump": "Felülbírálja a beszélgetési szál előresorolására vonatkozó alapértelmezett viselkedést.",
 	"apihelp-threadaction-param-sortkey": "A szál rendezőkulcsának beállítása erre az időbélyegre. Lehet <kbd>now</kbd>.",
 	"apihelp-threadaction-param-signature": "Ezen aláírás használata ehhez a hozzászóláshoz az alapértelmezett helyett.",
+	"apihelp-threadaction-param-method": "Soron belüli szerkesztőűrlapok lekérésekor az a metódus, amelyhez az űrlapot le kell kérni.",
 	"apihelp-threadaction-param-captchaword": "Válasz a CAPTCHA-ra.",
 	"apihelp-threadaction-param-captchaid": "CAPTCHA-azonosító az előző kérésből.",
 	"apierror-liquidthreads-alreadytop": "Ez a szál már eleve legfelső szintű.",
@@ -42,6 +55,7 @@
 	"apierror-liquidthreads-badsortkey": "Érvényes időbélyeget kell megadnod a <var>sortkey</var> paraméterben. Ennek ÉÉÉÉHHNNóóppmm formátumban, Unix-időbélyeg-formátumban kell lennie vagy a <kbd>now</kbd> értéknek kell lennie.",
 	"apierror-liquidthreads-badsubject": "A megadott tárgy érvénytelen.",
 	"apierror-liquidthreads-invalidtalkpage": "A megadott vitalap érvénytelen, vagy nincsenek rajta engedélyezve a megbeszélésszálak.",
+	"apierror-liquidthreads-noparent": "Meg kell adnod azt az új szülőszálat, amely alá a beszélgetési szálat az egyesítés során be kell illeszteni.",
 	"apierror-liquidthreads-noreplies-talkpage": "Nem válaszolhatsz erre a szálra, mert a vitalap le van védve válaszolás elől.",
 	"apierror-liquidthreads-noreplies-thread": "Nem válaszolhatsz erre a szálra, mert a szál le van védve válaszolás elől.",
 	"apierror-liquidthreads-nosubject": "A tárgy nem volt megadva vagy érvénytelen.",

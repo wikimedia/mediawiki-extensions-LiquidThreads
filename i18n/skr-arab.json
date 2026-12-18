@@ -1,8 +1,18 @@
 {
 	"@metadata": {
 		"authors": [
-			"Saraiki"
+			"Saraiki",
+			"Tauqeerkhansurani"
 		]
 	},
-	"lqt-no-new-messages": "تہاݙے کیتے کوئی نواں سنہیا کائنی۔"
+	"lqt-history-title": "دھاڳے دی تاریخ",
+	"lqt-no-new-messages": "تہاݙے کیتے کوئی نواں سنہیا کائنی۔",
+	"lqt-history-time": "وخت",
+	"lqt-history-user": "ورتکار",
+	"lqt-history-action": "سرگرمی",
+	"lqt-history-comment": "تبصرہ",
+	"lqt-history-thread": "دھاڳا",
+	"lqt-talkpage-history-title": "بحث ورقے دی تاریخ",
+	"lqt-talkpage-history-subtitle": "$1 کیتے",
+	"lqt-talkpage-history-tab": "سرخی"
 }
