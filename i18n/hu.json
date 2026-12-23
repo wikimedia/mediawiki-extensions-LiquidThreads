@@ -179,6 +179,7 @@
 	"lqt-preference-notify-talk": "Értesítés e-mailben, ha az általam figyelt témákhoz válasz érkezik",
 	"lqt-preference-watch-threads": "Az általam létrehozott és a válaszaimat tartalmazó témák felvétele a figyelőlistára",
 	"prefs-lqt": "Témák",
+	"prefs-description-lqt": "Döntsd el, hogyan jelenjenek meg a válaszok.",
 	"lqt-preference-display-depth": "A megjelenített válaszok mélysége, legfeljebb:",
 	"lqt-preference-display-count": "A megjelenített válaszok száma, legfeljebb:",
 	"lqt-preference-custom-signatures": "Felhasználók egyéni aláírásainak megjelenítése",
