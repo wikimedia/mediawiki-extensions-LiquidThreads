@@ -1,6 +1,7 @@
 <?php
 
 use MediaWiki\Message\Message;
+use MediaWiki\SpecialPage\SpecialPage;
 
 class SpecialSplitThread extends ThreadActionPage {
 	public function getFormFields() {

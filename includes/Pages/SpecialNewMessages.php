@@ -4,6 +4,7 @@ use MediaWiki\Deferred\DeferredUpdates;
 use MediaWiki\MediaWikiServices;
 use MediaWiki\Message\Message;
 use MediaWiki\SpecialPage\IncludableSpecialPage;
+use MediaWiki\SpecialPage\SpecialPage;
 
 class SpecialNewMessages extends IncludableSpecialPage {
 	public function __construct() {
