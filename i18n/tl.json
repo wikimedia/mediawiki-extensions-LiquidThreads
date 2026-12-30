@@ -2,7 +2,8 @@
 	"@metadata": {
 		"authors": [
 			"AnakngAraw",
-			"Jewel457"
+			"Jewel457",
+			"Jojit fb"
 		]
 	},
 	"lqt-desc": "Magdagdag ng bagting ng mga usapan sa pahina ng usapan",
@@ -22,7 +23,7 @@
 	"lqt-parent": "Magulang",
 	"lqt_delete": "Burahin",
 	"lqt_undelete": "Huwag burahin",
-	"lqt_permalink": "Kawing sa",
+	"lqt_permalink": "Link sa",
 	"lqt_fragment": "Katiting ng isang $1 mula sa $2",
 	"lqt_discussion_link": "usapan",
 	"lqt_from_talk": "Mula kay $1",
@@ -38,8 +39,8 @@
 	"lqt_hist_view_whole_thread": "Tingnan ang kasaysayang para sa kabuoan ng bagting",
 	"lqt_hist_no_revisions_error": "Walang anumang kasaysayan ng mga pagbabago ang bagting na ito.",
 	"lqt_hist_past_last_page_error": "Lumampas ka na sa bilang ng mga pahina ng umiiral na kasaysayan.",
-	"lqt_hist_tooltip_newer_disabled": "Hindi pinapagana ang kawing na ito sapagkat nasa unang pahina ka na.",
-	"lqt_hist_tooltip_older_disabled": "Hindi pinapagana ang kawing na ito sapagkat nasa huling pahina ka na.",
+	"lqt_hist_tooltip_newer_disabled": "Hindi pinapagana ang link na ito sapagkat nasa unang pahina ka na.",
+	"lqt_hist_tooltip_older_disabled": "Hindi pinapagana ang link na ito sapagkat nasa huling pahina ka na.",
 	"lqt_hist_split": "Hatiin ang tugon sa isang bagong sinulid",
 	"lqt_hist_edited_subject": "Binago ang paksa mula \"$2\" papuntang \"$3\"",
 	"lqt_hist_edited_subject_corrupt": "Binagong paksa",
@@ -110,7 +111,7 @@
 	"lqt-no-new-messages": "Walang bagong mga mensahe para sa iyo.",
 	"lqt-new-messages": "Walang bagong mga mensahe para sa iyo.",
 	"lqt-email-info-undo": "Ibalik ang bagting na ipinagwalang-bahala mo.",
-	"lqt-date-info": "Hindi pinapagana ang kawing dahil tinitingnan mo ang mga bagting na nagmumula sa lahat ng mga petsa.",
+	"lqt-date-info": "Hindi pinapagana ang link dahil tinitingnan mo ang mga bagting na nagmumula sa lahat ng mga petsa.",
 	"lqt-newmessages-context": "Buong sinulid",
 	"lqt-thread-created": "Nalikha",
 	"lqt-history-time": "Oras",
@@ -178,8 +179,8 @@
 	"lqt-ajax-update-link": "Isapanahon",
 	"lqt-thread-show-replies": "Ipakita ang $1 {{PLURAL:$1|tugon|mga tugon}}",
 	"lqt-thread-show-more": "Magpakita ng marami pang mga tugon",
-	"lqt-thread-link-url": "Kawing ng URL:",
-	"lqt-thread-link-title": "Kawing ng wikiteksto:",
+	"lqt-thread-link-url": "Link ng URL:",
+	"lqt-thread-link-title": "Link ng wikitext:",
 	"lqt-thread-link-copy": "Kopyahin sa tablang-ipitan",
 	"lqt-sign-not-necessary": "Hindi kailangang lagdaan ang pagpapaskil mo na may apat na mga tilde.\nKusang ipinapakita ang lagda.",
 	"lqt-marked-as-read-placeholder": "Ang sinulid na $1 ay minarkahan bilang nabasa na.",
